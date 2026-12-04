@@ -85,7 +85,7 @@ const SVCS=[
   // Nail Care
   {id:62,cat:"Nail Care & Grooming",name:"Classic Hand Clean",v:"",p:500,dur:45},
   {id:63,cat:"Nail Care & Grooming",name:"Classic Foot Clean",v:"",p:550,dur:45},
-  {id:64,cat:"Nail Care & Grooming",name:"Classic Hand & Foot Clean",v:"",p:800,dur:90},
+  {id:64,cat:"Nail Care & Grooming",name:"Classic Hand & Foot Clean",v:"",p:1000,dur:90},
   {id:65,cat:"Nail Care & Grooming",name:"Signature Manicure",v:"",p:600,dur:45},
   {id:66,cat:"Nail Care & Grooming",name:"Signature Pedicure",v:"",p:700,dur:45},
   {id:67,cat:"Nail Care & Grooming",name:"Signature Manicure & Pedicure",v:"",p:1100,dur:120},
